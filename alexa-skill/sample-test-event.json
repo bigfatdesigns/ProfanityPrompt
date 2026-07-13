@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": true,
+    "sessionId": "SessionId.test",
+    "application": {
+      "applicationId": "amzn1.ask.skill.test"
+    },
+    "attributes": {},
+    "user": {
+      "userId": "amzn1.ask.account.test"
+    }
+  },
+  "context": {
+    "System": {
+      "application": {
+        "applicationId": "amzn1.ask.skill.test"
+      },
+      "user": {
+        "userId": "amzn1.ask.account.test"
+      },
+      "device": {
+        "deviceId": "test-device",
+        "supportedInterfaces": {}
+      },
+      "apiEndpoint": "https://api.amazonalexa.com",
+      "apiAccessToken": "test-token"
+    }
+  },
+  "request": {
+    "type": "IntentRequest",
+    "requestId": "EdwRequestId.test",
+    "locale": "en-US",
+    "timestamp": "2026-07-13T20:00:00Z",
+    "intent": {
+      "name": "CreativeCurseIntent",
+      "confirmationStatus": "NONE"
+    }
+  }
+}

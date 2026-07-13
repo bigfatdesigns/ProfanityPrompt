@@ -78,6 +78,23 @@ API default URL: `http://localhost:3000`
 3. In your intent handler, call `GET https://<your-render-url>/phrase`.
 4. Speak the `phrase` field in Alexa response.
 
+## Alexa Integration (Implemented In This Repo)
+
+This repository now includes a full Alexa skill scaffold:
+
+- `alexa-skill/lambda/index.js` Lambda handler using `ask-sdk-core`
+- `alexa-skill/interaction-model.json` interaction model JSON
+- `alexa-skill/sample-test-event.json` Lambda test event
+- `alexa-skill/README.md` step-by-step AWS + Alexa Console setup
+
+Current default API target in Lambda:
+
+- `https://creative-cursing-api.onrender.com`
+
+You can override this with Lambda env var:
+
+- `API_BASE_URL`
+
 ## Notes
 
 - This MVP uses SQLite for simplicity.
