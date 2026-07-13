@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: creative-cursing-api
+    name: profanity-prompt-api
     runtime: node
     plan: free
     buildCommand: npm install

@@ -1,6 +1,6 @@
-# Creative Cursing API (Node + SQLite)
+# Profanity Prompt API (Node + SQLite)
 
-A small Node.js API for generating a two-word "creative curse" phrase from two tables:
+A small Node.js API for generating a two-word profanity prompt from two tables:
 - `words_a`
 - `words_b`
 
@@ -74,7 +74,7 @@ API default URL: `http://localhost:3000`
 ## Alexa Integration (High Level)
 
 1. Create an Alexa Custom Skill.
-2. Add intent (e.g. `CreativeCurseIntent`).
+2. Add intent (e.g. `ProfanityPromptIntent`).
 3. In your intent handler, call `GET https://<your-render-url>/phrase`.
 4. Speak the `phrase` field in Alexa response.
 

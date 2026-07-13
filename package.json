@@ -1,7 +1,7 @@
 {
-  "name": "creative-cursing-api",
+  "name": "profanity-prompt-api",
   "version": "1.0.0",
-  "description": "Node.js API for generating creative two-word curse phrases.",
+  "description": "Node.js API for generating two-word profanity prompts.",
   "main": "src/index.js",
   "type": "commonjs",
   "scripts": {

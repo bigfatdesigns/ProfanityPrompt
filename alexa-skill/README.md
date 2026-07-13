@@ -1,4 +1,4 @@
-# Alexa Skill Setup (Creative Cursing)
+# Alexa Skill Setup (Profanity Prompt)
 
 This folder contains everything needed to wire Alexa to your deployed API:
 - Lambda handler code in `lambda/index.js`
@@ -6,7 +6,7 @@ This folder contains everything needed to wire Alexa to your deployed API:
 
 ## 1. Create Lambda Function
 
-1. In AWS Lambda, create a function named `creative-cursing-skill`.
+1. In AWS Lambda, create a function named `profanity-prompt-skill`.
 2. Runtime: Node.js 20.x.
 3. Upload the contents of `alexa-skill/lambda` as a zip (or use inline editor).
 4. Add environment variable:
@@ -27,7 +27,7 @@ Then zip `index.js`, `package.json`, `package-lock.json`, and `node_modules`, an
 
 1. Go to Alexa Developer Console.
 2. Create Skill -> Custom.
-3. Invocation name: `creative cursing`.
+3. Invocation name: `profanity prompt`.
 4. In Build -> JSON Editor, paste `interaction-model.json`.
 5. Save and build model.
 
@@ -40,8 +40,8 @@ Then zip `index.js`, `package.json`, `package-lock.json`, and `node_modules`, an
 ## 5. Test in Alexa Console
 
 Use test phrases:
-- `open creative cursing`
-- `give me a creative curse`
+- `open profanity prompt`
+- `give me a profanity prompt`
 - `another one`
 
 Expected behavior:

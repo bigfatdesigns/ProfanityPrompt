@@ -69,5 +69,5 @@ app.post("/words/b", (req, res) => {
 });
 
 app.listen(port, () => {
-  console.log(`Creative Cursing API listening on port ${port}`);
+  console.log(`Profanity Prompt API listening on port ${port}`);
 });

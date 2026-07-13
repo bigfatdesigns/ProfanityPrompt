@@ -1,17 +1,17 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "creative cursing",
+      "invocationName": "profanity prompt",
       "intents": [
         {
-          "name": "CreativeCurseIntent",
+          "name": "ProfanityPromptIntent",
           "samples": [
-            "give me a creative curse",
-            "give me a phrase",
+            "give me a profanity prompt",
+            "give me a prompt",
             "new phrase",
             "another one",
             "make one up",
-            "say something creative"
+            "say something profane"
           ]
         },
         {

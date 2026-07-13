@@ -35,26 +35,26 @@ const LaunchRequestHandler = {
     return Alexa.getRequestType(handlerInput.requestEnvelope) === "LaunchRequest";
   },
   handle(handlerInput) {
-    const speakOutput = "Welcome to Creative Cursing. Say, give me a creative curse.";
+    const speakOutput = "Welcome to Profanity Prompt. Say, give me a profanity prompt.";
 
     return handlerInput.responseBuilder
       .speak(speakOutput)
-      .reprompt("Say, give me a creative curse.")
+      .reprompt("Say, give me a profanity prompt.")
       .getResponse();
   }
 };
 
-const CreativeCurseIntentHandler = {
+const ProfanityPromptIntentHandler = {
   canHandle(handlerInput) {
     return (
       Alexa.getRequestType(handlerInput.requestEnvelope) === "IntentRequest" &&
-      Alexa.getIntentName(handlerInput.requestEnvelope) === "CreativeCurseIntent"
+      Alexa.getIntentName(handlerInput.requestEnvelope) === "ProfanityPromptIntent"
     );
   },
   async handle(handlerInput) {
     try {
       const phrase = await fetchPhrase();
-      const speakOutput = `Here is your creative curse: ${phrase}. Want another?`;
+      const speakOutput = `Here is your profanity prompt: ${phrase}. Want another?`;
 
       return handlerInput.responseBuilder
         .speak(speakOutput)
@@ -66,7 +66,7 @@ const CreativeCurseIntentHandler = {
 
       return handlerInput.responseBuilder
         .speak(speakOutput)
-        .reprompt("Try saying, give me a creative curse.")
+        .reprompt("Try saying, give me a profanity prompt.")
         .getResponse();
     }
   }
@@ -80,11 +80,11 @@ const HelpIntentHandler = {
     );
   },
   handle(handlerInput) {
-    const speakOutput = "You can say, give me a creative curse, and I will generate one for you.";
+    const speakOutput = "You can say, give me a profanity prompt, and I will generate one for you.";
 
     return handlerInput.responseBuilder
       .speak(speakOutput)
-      .reprompt("Try saying, give me a creative curse.")
+      .reprompt("Try saying, give me a profanity prompt.")
       .getResponse();
   }
 };
@@ -110,11 +110,11 @@ const FallbackIntentHandler = {
     );
   },
   handle(handlerInput) {
-    const speakOutput = "I did not catch that. Try saying, give me a creative curse.";
+    const speakOutput = "I did not catch that. Try saying, give me a profanity prompt.";
 
     return handlerInput.responseBuilder
       .speak(speakOutput)
-      .reprompt("Say, give me a creative curse.")
+      .reprompt("Say, give me a profanity prompt.")
       .getResponse();
   }
 };
@@ -146,7 +146,7 @@ const ErrorHandler = {
 exports.handler = Alexa.SkillBuilders.custom()
   .addRequestHandlers(
     LaunchRequestHandler,
-    CreativeCurseIntentHandler,
+    ProfanityPromptIntentHandler,
     HelpIntentHandler,
     CancelAndStopIntentHandler,
     FallbackIntentHandler,
